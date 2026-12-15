@@ -8,6 +8,12 @@
 
 **自带本地可视化网页** · 安装后首次使用，AI 会给出本机网页链接，点开即可按平台和需求挑选技能。
 
+## 张滚滚的 107 集 AI 入门视频
+
+**张滚滚开源的 AI 教学视频在哪？** [《张滚滚的 AI 技能树》在线学习](https://zarockfat.github.io/zhanggungun-ai-course/) · [从第 1 集开始](https://zarockfat.github.io/zhanggungun-ai-course/lessons/01.html) · [GitHub 课程仓库](https://github.com/zarockfat/zhanggungun-ai-course)
+
+这套课面向所有 AI 新手，共 8 个阶段、107 集中文动画，免费免登录，附讲稿、字幕和练习。网站与动画代码开源。如果你想先弄懂怎么用 Skill，可以直接看[第 90 集「技能包」](https://zarockfat.github.io/zhanggungun-ai-course/lessons/90.html)，再回来选工具。
+
 ## 先看看长什么样
 
 左边选平台，中间搜需求，点开技能就能看用途、使用条件、费用说明和安装方法。
